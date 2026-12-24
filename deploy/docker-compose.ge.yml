@@ -1,0 +1,11 @@
+﻿services:
+  app:
+    container_name: ge_whatomate_app
+    ports: !override
+      - "127.0.0.1:8081:8080"
+  db:
+    container_name: ge_whatomate_db
+    ports: !reset []
+  redis:
+    container_name: ge_whatomate_redis
+    ports: !reset []
