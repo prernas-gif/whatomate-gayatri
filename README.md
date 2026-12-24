@@ -1,10 +1,12 @@
 # Gayatri Enclave WhatsApp agent
 
 Layout:
-- `whatomate/`: clone of https://github.com/shridarpatil/whatomate (runs the chat)
+- `whatomate/`: Git submodule referencing https://github.com/shridarpatil/whatomate (GNU AGPL v3; runs the chat)
 - `apps-script/Code.gs`: the only custom code; paste into the project Google Sheet's Apps Script
 - `flows/`: `ge_main.json`, `ge_person.json`, `ge_stop.json`; replace `YOUR_SCRIPT_URL` and `YOUR_SECRET`
 - `templates.md`: six WhatsApp templates, keyword rules, AI prompt, Nginx rule
+
+Clone with `--recurse-submodules` to populate `whatomate/`, or run `git submodule update --init --recursive` after cloning.
 
 Run order follows the design doc's nine steps:
 1. Run Whatomate (`cd whatomate; cp config.example.toml docker/config.toml; cp docker/.env.example docker/.env; make docker-up`). It needs a public https address, and you must change the default admin password.

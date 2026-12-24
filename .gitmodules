@@ -1,0 +1,3 @@
+[submodule "whatomate"]
+	path = whatomate
+	url = https://github.com/shridarpatil/whatomate.git
